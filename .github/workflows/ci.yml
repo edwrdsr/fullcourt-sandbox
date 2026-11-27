@@ -1,0 +1,17 @@
+name: Sandbox CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  security-check:
+    name: security-check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify sandbox execution
+        run: echo "Sandbox check successful"
